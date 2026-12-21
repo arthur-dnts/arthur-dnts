@@ -23,7 +23,7 @@
     age = 22
     
     education = [
-        "Computer Engineering - IFPB 2/10"
+        "Computer Engineering - IFPB 3/10"
     ]
     
     currently_learning = [
@@ -66,6 +66,7 @@
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff&style=for-the-badge" height="35px">
   <img src="https://custom-icon-badges.demolab.com/badge/C-00599c?logo=c_programming_language_alt&logoColor=white&style=for-the-badge">
+  <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white&style=for-the-badge" height="35px">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000&style=for-the-badge" height="35px">
   <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=fff&style=for-the-badge" height="35px">
   <img src="https://custom-icon-badges.demolab.com/badge/CSS3-0079d5?logo=css3-logo&logoColor=white&style=for-the-badge" height="35px">
@@ -79,7 +80,7 @@
 </div>
 
 <div align="center">
-  <img src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7?logo=vsc&logoColor=white&style=for-the-badge" height="35px">
+  <img src="https://custom-icon-badges.demolab.com/badge/VS%20Code-0078d7?logo=vsc&logoColor=white&style=for-the-badge" height="35px">
   <img src="https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=fff&style=for-the-badge" height="35px">
   <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=fff&style=for-the-badge" height="35px">
   <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff&style=for-the-badge" height="35px">
